@@ -12,6 +12,8 @@ An n8n workflow that reads a 50,000-record BMW sales dataset from Google Sheets,
  
 This workflow reads the processed CSV from the [Power BI dashboard repo](https://github.com/Vixtoe/bmw-global-sales-dashboard), which defines the metrics used here.
  
+To see the combined version of this project, with the Pandas pipeline, Power BI dashboard, and this workflow in one repo, click [here](https://github.com/Vixtoe/bmw-sales-reporting-kpi-automation).
+ 
 ## Data
  
 Dataset by Youssef Kandil, licensed CC0 (public domain), from [Kaggle](https://www.kaggle.com/datasets/y0ussefkandil/bmw-sales2010-2024).
